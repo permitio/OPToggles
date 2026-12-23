@@ -1,3 +1,6 @@
+> [!WARNING]
+> **OPToggles is deprecated and no longer maintained.** This repository is archived.
+
 <p  align="center">
  <img src="https://i.ibb.co/m4cN6nW/optoggles.png" height=170 alt="optoggles" border="0" />
 </p>
